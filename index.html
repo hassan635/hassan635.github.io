@@ -3,135 +3,278 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hasan Ali Tariq — AI Automation Engineer</title>
-<meta name="description" content="Hasan Ali Tariq — AI Automation Engineer in Melbourne, Australia. Agentic AI automation at Monash University for quality assurance, data analysis and data generation; AI agent evaluation with DeepEval; Playwright, Selenium, CI/CD.">
+<title>Hasan Ali Tariq — AI Automation Engineer · Agentic AI</title>
+<meta name="description" content="Hasan Ali Tariq helps businesses put agentic AI to work and teaches owners and professionals to use AI realistically. Lead QA Automation Engineer at Monash University, where he built AI agents for quality assurance, data analysis and data generation. Founder of ByteHurst and Mecha Anthropos.">
+<link rel="canonical" href="https://hasanalitariq.dev/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Hasan Ali Tariq — AI Automation Engineer · Agentic AI">
+<meta property="og:description" content="Agentic AI automation and enablement for businesses, and practical AI education for owners and professionals.">
+<meta property="og:url" content="https://hasanalitariq.dev/">
+<meta property="og:image" content="https://hasanalitariq.dev/assets/hasan-ali-og.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <style>
   :root {
-    --accent: #1f3864;
-    --accent-soft: #2e5aa8;
-    --bg: #fafaf8;
-    --card: #ffffff;
-    --text: #262626;
-    --muted: #595959;
-    --line: #e3e3de;
-    --chip-bg: #eef2f9;
-    --chip-text: #1f3864;
+    --bg: #f7f6f2;
+    --surface: #ffffff;
+    --text: #1c2130;
+    --muted: #5d6474;
+    --line: #e3e1da;
+    --accent: #16233b;
+    --accent-2: #2f4c80;
+    --red: #d63a45;
+    --chip-bg: #edf0f6;
+    --chip-text: #22355a;
+    --on-accent: #ffffff;
+    --shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 10px 30px rgba(16, 24, 40, .06);
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --accent: #8fb0e8;
-      --accent-soft: #a8c2f0;
-      --bg: #14161a;
-      --card: #1c1f25;
-      --text: #e6e6e2;
-      --muted: #9a9a94;
-      --line: #2c3038;
-      --chip-bg: #232c3d;
-      --chip-text: #a8c2f0;
+      --bg: #0d1220;
+      --surface: #141b2b;
+      --text: #e7e9ef;
+      --muted: #9ba4b6;
+      --line: #252f45;
+      --accent: #dbe4f7;
+      --accent-2: #9fb7e8;
+      --red: #ff6b74;
+      --chip-bg: #1b2540;
+      --chip-text: #c8d5f2;
+      --on-accent: #0d1220;
+      --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 30px rgba(0, 0, 0, .25);
     }
   }
   * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
   body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.6 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     -webkit-font-smoothing: antialiased;
   }
-  .wrap { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
-  header.masthead { border-bottom: 3px solid var(--accent); padding-bottom: 1.25rem; margin-bottom: 2rem; }
-  h1 { margin: 0; font-size: 2.3rem; letter-spacing: -0.02em; color: var(--accent); }
-  .tagline { margin: 0.3rem 0 0.9rem; font-size: 1.1rem; color: var(--muted); }
-  .contact { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; font-size: 0.95rem; padding: 0; margin: 0; list-style: none; }
-  .contact a { color: var(--accent-soft); text-decoration: none; }
-  .contact a:hover { text-decoration: underline; }
-  h2 {
-    font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.09em;
-    color: var(--accent); border-bottom: 1px solid var(--line);
-    padding-bottom: 0.35rem; margin: 2.4rem 0 1rem;
+  a { color: var(--accent-2); }
+  a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: 70rem; margin: 0 auto; padding: 0 1.5rem; }
+
+  /* top bar */
+  .topbar { border-bottom: 1px solid var(--line); }
+  .topbar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 64px; }
+  .brand { font-weight: 700; color: var(--accent); text-decoration: none; letter-spacing: -.01em; }
+  .brand::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 2px; background: var(--red); margin-right: .55rem; vertical-align: .12em; }
+  .topnav { display: flex; gap: 1.6rem; }
+  .topnav a { color: var(--muted); text-decoration: none; font-size: .92rem; font-weight: 500; }
+  .topnav a:hover { color: var(--accent); }
+
+  /* hero */
+  .hero { padding: 4.5rem 0 3.5rem; }
+  .hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 3.5rem; align-items: center; }
+  .kicker { display: flex; align-items: center; gap: .55rem; margin: 0; font-size: .78rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  .kicker::before { content: ""; width: 8px; height: 8px; border-radius: 2px; background: var(--red); flex: none; }
+  h1 { margin: .9rem 0 1.1rem; font-size: clamp(2.5rem, 5.4vw, 3.8rem); line-height: 1.04; letter-spacing: -.035em; color: var(--accent); font-weight: 800; }
+  .lead { margin: 0 0 1rem; max-width: 36ch; font-size: clamp(1.2rem, 2.2vw, 1.45rem); line-height: 1.42; font-weight: 500; letter-spacing: -.01em; }
+  .sub { margin: 0; max-width: 60ch; color: var(--muted); }
+  .btns { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.8rem; }
+  .btn {
+    display: inline-flex; align-items: center; gap: .45rem; padding: .72rem 1.2rem; border-radius: 10px;
+    font-family: inherit; font-size: .95rem; font-weight: 600; line-height: 1; text-decoration: none; cursor: pointer;
+    background: var(--accent); color: var(--on-accent); border: 1px solid var(--accent);
   }
-  p.summary { margin: 0; }
-  .skill-group { margin: 0 0 0.9rem; }
-  .skill-group h3 { margin: 0 0 0.35rem; font-size: 0.95rem; }
-  .chips { display: flex; flex-wrap: wrap; gap: 0.35rem; }
-  .chips span {
-    background: var(--chip-bg); color: var(--chip-text);
-    border-radius: 999px; padding: 0.15rem 0.7rem; font-size: 0.85rem; white-space: nowrap;
+  .btn.ghost { background: transparent; color: var(--accent); border-color: var(--line); }
+  .btn:hover { filter: brightness(1.08); }
+  .btn.ghost:hover { border-color: var(--accent-2); }
+  .portrait { margin: 0; }
+  .portrait img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 24px; border: 1px solid var(--line); box-shadow: var(--shadow); }
+  .portrait figcaption { margin-top: .8rem; font-size: .85rem; color: var(--muted); text-align: center; }
+
+  /* stats */
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .stats div { padding: 1.5rem 1.2rem 1.4rem 0; }
+  .stats div + div { padding-left: 1.2rem; border-left: 1px solid var(--line); }
+  .stats b { display: block; font-size: 1.9rem; line-height: 1.1; letter-spacing: -.03em; color: var(--accent); }
+  .stats span { font-size: .88rem; color: var(--muted); }
+
+  /* sections */
+  .block { padding: 4rem 0 1rem; }
+  .block .wrap { display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 2.5rem; }
+  .label { position: relative; }
+  .label > div { position: sticky; top: 1.5rem; }
+  .label h2 { margin: 0; font-size: .78rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  .label p { margin: .6rem 0 0; font-size: 1.25rem; line-height: 1.3; font-weight: 700; letter-spacing: -.02em; color: var(--accent); }
+  .intro { margin: 0 0 1.6rem; color: var(--muted); max-width: 66ch; }
+  .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 1.4rem 1.3rem; box-shadow: var(--shadow); }
+  .card .n { display: block; font-size: .78rem; font-weight: 700; letter-spacing: .1em; color: var(--red); margin-bottom: .7rem; }
+  .card h3 { margin: 0 0 .5rem; font-size: 1.08rem; letter-spacing: -.01em; color: var(--accent); }
+  .card p { margin: 0; font-size: .95rem; color: var(--muted); }
+  .card.wide { grid-column: 1 / -1; display: grid; grid-template-columns: 12rem 1fr; gap: 1.2rem; align-items: baseline; }
+
+  /* experience timeline */
+  .timeline { border-left: 2px solid var(--line); padding-left: 1.8rem; }
+  article.role { position: relative; margin: 0 0 2.4rem; }
+  article.role::before {
+    content: ""; position: absolute; left: calc(-1.8rem - 7px); top: .42rem; width: 12px; height: 12px; border-radius: 50%;
+    background: var(--bg); border: 2px solid var(--accent-2);
   }
-  article.role { margin: 0 0 1.6rem; }
-  .role-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
-  .role-head h3 { margin: 0; font-size: 1.05rem; }
-  .role-head .dates { color: var(--muted); font-size: 0.9rem; font-style: italic; white-space: nowrap; }
-  .org { color: var(--accent-soft); font-weight: 600; font-size: 0.95rem; margin: 0.1rem 0 0.4rem; }
+  .timeline > article.role:first-child::before { background: var(--red); border-color: var(--red); }
+  .role-head { display: flex; justify-content: space-between; align-items: baseline; gap: .4rem 1rem; flex-wrap: wrap; }
+  .role-head h3 { margin: 0; font-size: 1.1rem; letter-spacing: -.01em; color: var(--accent); }
+  .role-head .dates { color: var(--muted); font-size: .86rem; font-weight: 500; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .org { margin: .15rem 0 .55rem; color: var(--accent-2); font-weight: 600; font-size: .95rem; }
   .org .loc { color: var(--muted); font-weight: 400; }
-  ul.points { margin: 0.3rem 0 0; padding-left: 1.15rem; }
-  ul.points li { margin-bottom: 0.35rem; }
-  ul.points li::marker { color: var(--accent-soft); }
-  .tech { font-size: 0.85rem; color: var(--muted); font-style: italic; margin-top: 0.45rem; }
-  details.earlier { border: 1px solid var(--line); border-radius: 10px; padding: 0.6rem 1rem; background: var(--card); }
-  details.earlier summary { cursor: pointer; font-weight: 600; color: var(--accent-soft); }
-  details.earlier[open] summary { margin-bottom: 1rem; }
-  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.8rem; color: var(--muted); font-size: 0.85rem; }
-  button.print {
-    background: var(--accent); color: #fff; border: 0; border-radius: 8px;
-    padding: 0.5rem 1rem; font-size: 0.9rem; cursor: pointer;
+  ul.points { margin: .3rem 0 0; padding-left: 1.1rem; }
+  ul.points li { margin-bottom: .4rem; }
+  ul.points li::marker { color: var(--red); }
+  .tech { margin: .7rem 0 0; font-size: .84rem; color: var(--muted); }
+  details.earlier { margin: 0; }
+  details.earlier summary {
+    list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: .5rem; margin-bottom: 1.6rem;
+    padding: .55rem 1rem; border: 1px solid var(--line); border-radius: 999px; font-weight: 600; font-size: .92rem; color: var(--accent);
+    background: var(--surface);
   }
-  @media (prefers-color-scheme: dark) { button.print { color: #14161a; } }
-  button.print:hover { opacity: 0.9; }
+  details.earlier summary::-webkit-details-marker { display: none; }
+  details.earlier summary::after { content: "+"; color: var(--red); font-weight: 700; }
+  details.earlier[open] summary::after { content: "–"; }
+
+  /* skills */
+  .skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .skill-group { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 1.1rem 1.2rem; }
+  .skill-group h3 { margin: 0 0 .65rem; font-size: .95rem; color: var(--accent); }
+  .chips { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .chips span { background: var(--chip-bg); color: var(--chip-text); border-radius: 999px; padding: .2rem .72rem; font-size: .84rem; white-space: nowrap; }
+
+  .edu { margin: 0; padding: 0; list-style: none; display: grid; gap: .8rem; }
+  .edu li { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1rem 1.2rem; }
+
+  /* contact */
+  .contact-band { margin: 4rem 0 0; padding: 3.2rem 0; background: var(--accent); color: var(--on-accent); }
+  .contact-band .wrap { display: flex; justify-content: space-between; align-items: center; gap: 2rem; flex-wrap: wrap; }
+  .contact-band h2 { margin: 0 0 .4rem; font-size: clamp(1.5rem, 3vw, 2rem); letter-spacing: -.02em; }
+  .contact-band p { margin: 0; max-width: 52ch; opacity: .85; }
+  .contact-band .btn { background: var(--on-accent); color: var(--accent); border-color: var(--on-accent); }
+  .contact-band .btn.ghost { background: transparent; color: var(--on-accent); border-color: currentColor; opacity: .9; }
+  footer { padding: 1.4rem 0 2.4rem; color: var(--muted); font-size: .85rem; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+
+  @media (max-width: 900px) {
+    .topnav { display: none; }
+    .hero { padding: 2.6rem 0 2.6rem; }
+    .hero .wrap { grid-template-columns: 1fr; gap: 1.8rem; }
+    .portrait { order: -1; width: 168px; }
+    .portrait figcaption { display: none; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .stats div, .stats div + div { padding: 1.1rem 1rem; border-left: 0; }
+    .stats div:nth-child(even) { border-left: 1px solid var(--line); }
+    .stats div:nth-child(n+3) { border-top: 1px solid var(--line); }
+    .stats b { font-size: 1.35rem; }
+    .block { padding-top: 3rem; }
+    .block .wrap { grid-template-columns: 1fr; gap: 1.2rem; }
+    .label > div { position: static; }
+    .cards, .skills { grid-template-columns: 1fr; }
+    .card.wide { grid-template-columns: 1fr; gap: .4rem; }
+  }
+
   @media print {
-    :root { --bg: #fff; --card: #fff; --text: #000; --muted: #444; --accent: #1f3864; --accent-soft: #1f3864; --line: #bbb; --chip-bg: #eee; --chip-text: #1f3864; }
-    body { font-size: 11.5px; }
+    :root { --bg: #fff; --surface: #fff; --text: #000; --muted: #444; --line: #ccc; --accent: #16233b; --accent-2: #16233b; --red: #16233b; --chip-bg: #eee; --chip-text: #16233b; --shadow: none; }
+    @page { margin: 14mm; }
+    body { font-size: 11px; }
     .wrap { max-width: none; padding: 0; }
-    footer, button.print { display: none; }
-    details.earlier { border: 0; padding: 0; }
+    .topbar, .btns, .contact-band, footer, .portrait figcaption { display: none; }
+    .hero { padding: 0 0 1rem; }
+    .hero .wrap { grid-template-columns: 1fr 90px; gap: 1.5rem; }
+    h1 { font-size: 26px; margin: .3rem 0 .5rem; }
+    .lead { font-size: 14px; max-width: none; }
+    .portrait img { border-radius: 8px; box-shadow: none; }
+    .stats div { padding: .5rem .6rem; }
+    .stats b { font-size: 16px; }
+    .block { padding: 1.1rem 0 0; }
+    .block .wrap { grid-template-columns: 1fr; gap: .5rem; }
+    .label p { display: none; }
+    .card, .skill-group, .edu li { box-shadow: none; padding: .6rem .8rem; }
     details.earlier summary { display: none; }
     details.earlier:not([open]) > article { display: block; }
+    article.role, .card { break-inside: avoid; }
     a { color: inherit; text-decoration: none; }
-    article.role { break-inside: avoid; }
   }
 </style>
 </head>
 <body>
-<div class="wrap">
 
-<header class="masthead">
-  <h1>Hasan Ali Tariq</h1>
-  <p class="tagline">AI Automation Engineer &middot; Agentic AI &middot; Lead QA Automation at Monash University</p>
-  <ul class="contact">
-    <li>Melbourne, Australia</li>
-    <li><a id="mail" href="#">Email</a></li>
-    <li><a href="https://www.linkedin.com/in/hassanali635" rel="me">LinkedIn</a></li>
-  </ul>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top">Hasan Ali Tariq</a>
+    <nav class="topnav" aria-label="Sections">
+      <a href="#what-i-do">What I do</a>
+      <a href="#monash">Agentic AI at Monash</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
 </header>
 
-<section>
-  <h2>Professional Summary</h2>
-  <p class="summary">AI Automation Engineer with 14+ years in software quality and automation, nearly six of them at Monash University (2019–2020 and 2022–present). At Monash I design and run <strong>agentic AI automation</strong>: AI agents that carry the university's quality assurance process from requirements through test design, automation code, execution and evaluation, and agentic workflows that analyse data and generate realistic test data on demand. I also lead the testing of Monash's own AI agent-based applications, with LLM-as-a-judge evaluation (DeepEval) as automated quality gates. Underneath sits a long record of automation frameworks built from scratch (Playwright, Selenium, Cypress), CI/CD, and API, security (OWASP) and performance testing for organisations across Australia, Singapore, New Zealand, Malaysia and Germany. ISTQB certified.</p>
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="kicker">AI Automation Engineer · Agentic AI · Melbourne</p>
+      <h1>Hasan Ali Tariq</h1>
+      <p class="lead">I help businesses put agentic AI to work, and teach owners and professionals to use AI in a realistic, practical way.</p>
+      <p class="sub">I build AI agents that take over real, repetitive jobs inside the tools a team already uses, with people kept in the loop for anything that needs judgement. At Monash University I lead QA automation and built the agents that run its quality assurance, data analysis and data generation. Through my companies, <a href="https://bytehurst.com" rel="noopener">ByteHurst</a> in Kuching and <a href="https://mechaanthropos.com" rel="noopener">Mecha Anthropos</a> in Melbourne, I do the same for businesses and teach people to use AI as something that augments their work, not a flashy extra.</p>
+      <div class="btns">
+        <a class="btn js-mail" href="#contact">Email me</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/hassanali635" rel="me noopener">LinkedIn</a>
+        <button class="btn ghost" type="button" onclick="window.print()">Save as PDF</button>
+      </div>
+    </div>
+    <figure class="portrait">
+      <img src="assets/hasan-ali.webp" alt="Hasan Ali Tariq" width="720" height="720">
+      <figcaption>Melbourne, Australia</figcaption>
+    </figure>
+  </div>
 </section>
 
-<section>
-  <h2>Agentic AI at Monash University</h2>
-  <ul class="points">
-    <li><strong>Agentic QA automation.</strong> Built AI agents that run Monash's quality assurance workflow end to end: reading requirements and user stories, generating test cases, writing and maintaining Playwright automation code, running suites in CI and evaluating the results, with engineers reviewing rather than hand-writing each step.</li>
-    <li><strong>Data analysis and data generation.</strong> Implemented agentic workflows that analyse application and test data, report what they find, and generate realistic, valid test data through backend APIs, replacing slow manual data preparation and checking.</li>
-    <li><strong>Evaluating AI agents.</strong> Lead the testing of Monash's AI agent-based applications: test and evaluation strategy for non-deterministic, LLM-driven behaviour, with DeepEval metrics (answer relevancy, faithfulness, hallucination) as automated release gates.</li>
-  </ul>
+<div class="wrap">
+  <div class="stats">
+    <div><b>14+ years</b><span>in software quality and automation</span></div>
+    <div><b>~6 years</b><span>at Monash University</span></div>
+    <div><b>5 countries</b><span>Australia, Singapore, NZ, Malaysia, Germany</span></div>
+    <div><b>ISTQB</b><span>certified tester</span></div>
+  </div>
+</div>
+
+<section class="block" id="what-i-do">
+  <div class="wrap">
+    <div class="label"><div><h2>What I do</h2><p>Agents that do real work, and people who know how to use them</p></div></div>
+    <div>
+      <div class="cards">
+        <div class="card"><span class="n">01</span><h3>Agentic AI automation</h3><p>AI agents that take over one real, repetitive job end to end: answering enquiries, chasing follow-ups, checking quality, analysing and generating data. Built in the tools a team already uses and tested on real data.</p></div>
+        <div class="card"><span class="n">02</span><h3>AI enablement</h3><p>A handover that sticks: documentation, prompts, accounts and training, so the team can run the agent, change it and build the next one without depending on me.</p></div>
+        <div class="card"><span class="n">03</span><h3>Teaching AI, realistically</h3><p>Courses and online workshops for business owners and professionals on using AI as a working partner: where it genuinely helps, where it doesn't, and how to use it safely with client data. No hype, no demos that never get used.</p></div>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section>
-  <h2>Core Skills</h2>
-  <div class="skill-group"><h3>AI automation &amp; agentic AI</h3><div class="chips"><span>Agentic AI workflows</span><span>AI agents for QA</span><span>LLM-driven data analysis</span><span>Test data generation with AI</span><span>Claude &amp; Claude Code</span><span>Model Context Protocol (MCP)</span><span>CrewAI</span><span>n8n</span><span>Prompt engineering</span><span>Python</span></div></div>
-  <div class="skill-group"><h3>AI quality &amp; evaluation</h3><div class="chips"><span>AI-agent &amp; LLM app testing</span><span>DeepEval (LLM-as-a-judge)</span><span>Hallucination &amp; faithfulness metrics</span><span>Test generation with Claude</span><span>LLM code generation</span></div></div>
-  <div class="skill-group"><h3>Test automation</h3><div class="chips"><span>Playwright</span><span>Selenium WebDriver</span><span>Cypress</span><span>Appium</span><span>TypeScript / JavaScript</span><span>C#</span><span>Python</span><span>Java</span><span>Page Object Model</span><span>BDD — Cucumber / SpecFlow</span></div></div>
-  <div class="skill-group"><h3>API testing</h3><div class="chips"><span>REST contract testing</span><span>Postman</span><span>Bruno</span><span>Insomnia</span><span>RestSharp</span><span>API mocking</span></div></div>
-  <div class="skill-group"><h3>CI/CD &amp; cloud</h3><div class="chips"><span>Jenkins</span><span>Azure DevOps</span><span>Bamboo</span><span>TeamCity</span><span>Docker</span><span>AWS</span><span>BrowserStack</span></div></div>
-  <div class="skill-group"><h3>Security &amp; performance</h3><div class="chips"><span>OWASP Top 10</span><span>OWASP ZAP</span><span>SQLi / XSS testing</span><span>NMAP</span><span>Wireshark</span><span>JMeter</span><span>Locust</span></div></div>
-  <div class="skill-group"><h3>Databases &amp; process</h3><div class="chips"><span>MS SQL Server</span><span>PostgreSQL</span><span>MySQL</span><span>SOQL</span><span>ETL verification</span><span>ISTQB</span><span>Agile-SCRUM</span><span>UAT facilitation</span><span>Accessibility testing</span><span>Mentoring</span></div></div>
+<section class="block" id="monash">
+  <div class="wrap">
+    <div class="label"><div><h2>Agentic AI at Monash</h2><p>Nearly six years at Monash University</p></div></div>
+    <div>
+      <div class="cards">
+        <div class="card"><span class="n">QA</span><h3>Agentic QA automation</h3><p>AI agents that run Monash's quality assurance workflow end to end: reading requirements and user stories, generating test cases, writing and maintaining Playwright automation code, running suites in CI and evaluating the results, with engineers reviewing rather than hand-writing each step.</p></div>
+        <div class="card"><span class="n">DATA</span><h3>Data analysis and generation</h3><p>Agentic workflows that analyse application and test data, report what they find, and generate realistic, valid test data through backend APIs, replacing slow manual data preparation and checking.</p></div>
+        <div class="card"><span class="n">EVALS</span><h3>Evaluating AI agents</h3><p>Test and evaluation strategy for Monash's AI agent-based applications, with DeepEval metrics (answer relevancy, faithfulness, hallucination) as automated release gates for non-deterministic, LLM-driven behaviour.</p></div>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section>
-  <h2>Professional Experience</h2>
-
+<section class="block" id="experience">
+  <div class="wrap">
+    <div class="label"><div><h2>Experience</h2><p>Lead QA automation to agentic AI</p></div></div>
+    <div>
+      <p class="intro">AI Automation Engineer with 14+ years in software quality and automation, nearly six of them at Monash University (2019–2020 and 2022–present). At Monash I design and run <strong>agentic AI automation</strong>: AI agents that carry the university's quality assurance process from requirements through test design, automation code, execution and evaluation, and agentic workflows that analyse data and generate realistic test data on demand. I also lead the testing of Monash's own AI agent-based applications, with LLM-as-a-judge evaluation (DeepEval) as automated quality gates. Underneath sits a long record of automation frameworks built from scratch (Playwright, Selenium, Cypress), CI/CD, and API, security (OWASP) and performance testing for organisations across Australia, Singapore, New Zealand, Malaysia and Germany. ISTQB certified.</p>
+      <div class="timeline">
   <article class="role">
     <div class="role-head"><h3>Lead QA Automation Engineer · AI &amp; Agentic Automation</h3><span class="dates">Mar 2022 – Present</span></div>
     <p class="org">Monash University <span class="loc">— Melbourne</span></p>
@@ -272,29 +415,63 @@
     </article>
 
   </details>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section>
-  <h2>Education &amp; Certifications</h2>
-  <ul class="points">
-    <li><strong>ISTQB Certified Tester</strong></li>
-    <li><strong>Bachelor of Engineering (Honours), Computer and Information Systems</strong> — NED University of Engineering and Technology, 2012</li>
-  </ul>
+<section class="block" id="skills">
+  <div class="wrap">
+    <div class="label"><div><h2>Skills</h2><p>Tools I use every week</p></div></div>
+    <div class="skills">
+  <div class="skill-group"><h3>AI automation &amp; agentic AI</h3><div class="chips"><span>Agentic AI workflows</span><span>AI agents for QA</span><span>LLM-driven data analysis</span><span>Test data generation with AI</span><span>Claude &amp; Claude Code</span><span>Model Context Protocol (MCP)</span><span>CrewAI</span><span>n8n</span><span>Prompt engineering</span><span>Python</span></div></div>
+  <div class="skill-group"><h3>AI quality &amp; evaluation</h3><div class="chips"><span>AI-agent &amp; LLM app testing</span><span>DeepEval (LLM-as-a-judge)</span><span>Hallucination &amp; faithfulness metrics</span><span>Test generation with Claude</span><span>LLM code generation</span></div></div>
+  <div class="skill-group"><h3>Test automation</h3><div class="chips"><span>Playwright</span><span>Selenium WebDriver</span><span>Cypress</span><span>Appium</span><span>TypeScript / JavaScript</span><span>C#</span><span>Python</span><span>Java</span><span>Page Object Model</span><span>BDD — Cucumber / SpecFlow</span></div></div>
+  <div class="skill-group"><h3>API testing</h3><div class="chips"><span>REST contract testing</span><span>Postman</span><span>Bruno</span><span>Insomnia</span><span>RestSharp</span><span>API mocking</span></div></div>
+  <div class="skill-group"><h3>CI/CD &amp; cloud</h3><div class="chips"><span>Jenkins</span><span>Azure DevOps</span><span>Bamboo</span><span>TeamCity</span><span>Docker</span><span>AWS</span><span>BrowserStack</span></div></div>
+  <div class="skill-group"><h3>Security &amp; performance</h3><div class="chips"><span>OWASP Top 10</span><span>OWASP ZAP</span><span>SQLi / XSS testing</span><span>NMAP</span><span>Wireshark</span><span>JMeter</span><span>Locust</span></div></div>
+  <div class="skill-group"><h3>Databases &amp; process</h3><div class="chips"><span>MS SQL Server</span><span>PostgreSQL</span><span>MySQL</span><span>SOQL</span><span>ETL verification</span><span>ISTQB</span><span>Agile-SCRUM</span><span>UAT facilitation</span><span>Accessibility testing</span><span>Mentoring</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="education">
+  <div class="wrap">
+    <div class="label"><div><h2>Education</h2><p>Qualifications</p></div></div>
+    <ul class="edu">
+      <li><strong>ISTQB Certified Tester</strong></li>
+      <li><strong>Bachelor of Engineering (Honours), Computer and Information Systems</strong> — NED University of Engineering and Technology, 2012</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<section class="contact-band" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Working out where AI fits?</h2>
+      <p>Whether it's an agent for one job in your business or a workshop for your team, send me a note and we'll talk it through.</p>
+    </div>
+    <div class="btns" style="margin:0">
+      <a class="btn js-mail" href="#contact">Email me</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/hassanali635" rel="me noopener">LinkedIn</a>
+    </div>
+  </div>
 </section>
 
 <footer>
-  <span>References available on request.</span>
-  <button class="print" onclick="window.print()">Print / Save as PDF</button>
+  <div class="wrap">
+    <span>© 2026 Hasan Ali Tariq · Melbourne, Australia</span>
+    <span>References available on request.</span>
+  </div>
 </footer>
 
-</div>
 <script>
   // Assemble the mailto link at runtime to deter address-harvesting bots.
   (function () {
-    var u = 'hassan.a.tariq', d = 'gmail.com';
-    var a = document.getElementById('mail');
-    a.href = 'mailto:' + u + '@' + d;
-    a.textContent = u + '@' + d;
+    var e = 'hassan.a.tariq' + '@' + 'gmail.com';
+    document.querySelectorAll('.js-mail').forEach(function (a) { a.href = 'mailto:' + e; a.title = e; });
   })();
 </script>
 </body>
